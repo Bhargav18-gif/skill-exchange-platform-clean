@@ -1,0 +1,48 @@
+skill-exchange-platform/
+│
+├── app.py                  # Main Flask app (entry point)
+├── config.py               # Firebase & app configuration
+├── requirements.txt        # All dependencies
+│
+├── /routes                 # All API routes (controllers)
+│   ├── auth_routes.py
+│   ├── user_routes.py
+│   ├── skill_routes.py
+│   ├── match_routes.py
+│   ├── session_routes.py
+│   └── credit_routes.py
+│
+├── /services               # Business logic (important for viva)
+│   ├── firebase_service.py
+│   ├── matching_service.py
+│   ├── credit_service.py
+│   └── chat_service.py
+│
+├── /models                 # Data structure (schema-like)
+│   ├── user_model.py
+│   ├── session_model.py
+│   └── review_model.py
+│
+├── /templates              # HTML pages (Frontend)
+│   ├── index.html
+│   ├── login.html
+│   ├── dashboard.html
+│   ├── profile.html
+│   ├── match.html
+│   └── chat.html
+│
+├── /static                 # CSS, JS, Images
+│   ├── /css
+│   │   └── style.css
+│   ├── /js
+│   │   └── app.js
+│   └── /images
+│
+├── /utils                  # Helper functions
+│   ├── validators.py
+│   └── helpers.py
+│
+├── /database               # Firebase connection setup
+│   └── firebase_config.json
+│
+└── README.md               # Project explanation
